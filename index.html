@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierwszy Dotyk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="particles"></canvas>
+
+    <div id="intro">
+  <div class="intro-content">
+    <img src="image.png" class="intro-img">
+    <h1>Pierwszy Dotyk</h1>
+  </div>
+</div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <img src="ChatGPT Image Apr 8, 2026, 12_11_46 PM.png" alt="Gra" class="product-img">
+      <!-- <h1 class="hero-title">Pierwszy Dotyk</h1> -->
+<p class="hero-sub">
+  Gra, której nie zapomnisz po pierwszej nocy
+</p>
+      <a href="#buy" class="btn">Kup teraz — zacznij grę</a>
+      <p class="urgency">🔥 Limitowana edycja – dostępne teraz</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <h2>O grze</h2>
+    <p>
+      "Pierwszy Dotyk" to wyjątkowa gra dla par i nie tylko.
+      Pozwala odkrywać emocje, budować napięcie i przełamywać bariery.
+    </p>
+  </section>
+
+  <!-- HOW -->
+  <section class="section dark">
+    <h2>Jak działa?</h2>
+    <div class="cards">
+      <div class="card">💡 Losujesz kartę</div>
+      <div class="card">🔥 Wykonujesz zadanie</div>
+      <div class="card">❤️ Budujesz napięcie</div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section">
+    <h2>Opinie</h2>
+    <div class="reviews">
+      <p>"Najlepsza gra na randkę!" ⭐⭐⭐⭐⭐</p>
+      <p>"Mega klimat i emocje!" ⭐⭐⭐⭐⭐</p>
+    </div>
+  </section>
+
+  <!-- BUY -->
+  <section class="section buy" id="buy">
+    <h2>Kup teraz</h2>
+    <p>Dostępna w limitowanej ilości</p>
+    <a href="https://twoj-link-do-sklepu.pl" class="btn big">Kup za 99 zł</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Pierwszy Dotyk</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // cinematic intro hide
+window.addEventListener("load", () => {
+  const intro = document.getElementById("intro");
+
+  setTimeout(() => {
+    intro.classList.add("intro-hide");
+  }, 2500);
+});
+  </script>
+</body>
+</html>
